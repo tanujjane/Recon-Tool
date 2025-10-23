@@ -1,0 +1,5 @@
+{
+  "name": "Bug Bounty Recon Tool",
+  "description": "An automated recon tool that takes a domain, finds subdomains, and runs vulnerability scans using simulated outputs from popular bug bounty tools, powered by Gemini.",
+  "requestFramePermissions": []
+}
